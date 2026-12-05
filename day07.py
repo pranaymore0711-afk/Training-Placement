@@ -120,7 +120,7 @@ emp = Employee()
 emp.info()
 #emp.get_comapany_name()'''
 
-class vehicle():
+'''class vehicle():
     def vehical_info(self):
         print("In vehical class")
 
@@ -135,6 +135,135 @@ class SportCar(car):
 sc = SportCar()
 sc.sport_info()
 sc.car_info()
-sc.vehical_info()                
+sc.vehical_info() '''
+
+#class mothe class father inheritance from mothe and child inherit from father
+
+'''class Mother():
+    def Mother(self):
+        print("In the Mother class")
+
+class Father(Mother):
+    def Father(self):
+        print("In the Father class")
+
+class Son(Father):
+    def Son(self):
+        print("In the Child class")
+
+c = Son()
+c.Son()
+c.Father()
+c.Mother()'''
+
+#Multiple Inheritance
+'''class person():
+    def person_info(self,name,age):
+        print("In person class")
+        print('Name:',name,'Age:',age)
+
+class company:
+    def company_info(self,company_name,location):
+        print('Inside Company class')
+        print('Name:',company_name,'location:',location)
+
+class Employee(person,company):
+    def Employee_info(self,salary,skill):
+        print('Inside Employee class')
+        print('Salary:',salary,'skill:',skill)    
+
+#Create object of Employee
+emp = Employee()
+emp.Employee_info(120000,'Machine Learning')
+emp.company_info('Google','Pune')
+emp.person_info('Pranay',20) '''
 
 
+#Hybrid Inheritance
+'''class Vehicle():
+    def vehical_info(self):
+        print("In vehical class")
+class Car(Vehicle):
+    def car_info(self):
+        print("In car class")
+class Truck(Car):
+    def truck_info(self):
+        print("In truck class")
+class SportCar(Truck,Vehicle):
+    def sport_info(self):
+        print("In sportcar class")
+
+
+sc = SportCar()
+sc.sport_info()
+sc.car_info()
+sc.vehical_info()
+sc.truck_info()'''
+
+'''class student():
+    def __init__(self,name,roll_no,marks):
+        self.marks = marks
+
+    def display(self):
+        print(f"Name={self.name}")
+        print(f"Roll No = {self.roll_no}")
+        print(f"Marks = {self.marks}")
+
+class StudentManagementSystem():
+    def __init__ (self):
+        self.studentlist = []
+
+    def add_student(self,name,roll_no,marks):
+        self.studentlist.append(student)
+        return True
+
+    def display_students(self):
+        for students in self.studentlist:
+            student.display
+
+def main():
+    system = StudentManagementSystem()
+    system.add_student("Pranay",11,100)
+    system.display_students()
+
+if __name__ == "__main__":
+    main() '''
+
+class Student():
+    def __init__(self,name,roll_no,marks):
+        self.name = name
+        self.roll_no = roll_no
+        self.marks = marks
+
+    def display(self):
+        print(f"Name = {self.name}")
+        print(f"Roll No = {self.roll_no}")
+        print(f"Marks = {self.marks}")
+        
+class StudentManagementSystem():
+    def __init__(self):
+        self.studentlist = []
+
+    def add_student(self,name,roll_no,marks):
+        students = Student(name,roll_no,marks)
+        self.studentlist.append(students)
+        return True
+
+    def display_students(self):
+        for students in self.studentlist:
+            students.display()
+
+    def find_student(self,roll_no):
+        for student in self.studentlist:
+            if student.roll_no == roll_no:
+                student.display()
+                return student
+
+def main():
+    system = StudentManagementSystem()
+    system.add_student("Pranay",11,100)
+    # system.display_students()
+    system.find_student(11)
+
+if __name__ == "__main__":
+    main()

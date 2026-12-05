@@ -1,0 +1,1 @@
+{"name": "Pranay", "isTall": true, "hobbies": ["eating", "sleeping", "traveling"], "age": 8, "address": {"work": null, "home": ["India", "Delhi"]}, "friends": [{"name": "Ganesh", "hobbies": ["eating", "sleeping", "reading"]}, {"name": "Kiran", "hobbies": ["running", "swimming"]}]}
