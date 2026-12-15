@@ -1,0 +1,95 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Example</title>
+    <style>
+        /* Class selector (starts with a dot .) */
+        .class-example {
+            color: #2563eb;
+            font-size: 18px;
+        }
+
+        /* ID selector (starts with a hash #) */
+        #id-example {
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors Demonstration</h1>
+
+    <p class="class-example">This is a class selector example</p>
+
+    <p id="id-example">This is an ID selector example</p>
+
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<style>
+  .container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:10px;
+  }
+
+  .item{
+    background-color:lightgreen;
+    padding:20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="item">1</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+  <div class="item">4</div>
+  <div class="item">5</div>
+  <div class="item">6</div>
+</div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .container{
+    display:flex;
+    gap:10px;
+  }
+
+  .box{
+    flex:1;
+    background-color:skyblue;
+    padding:20px;
+  }
+
+  /* Mobile View */
+  @media (max-width: 768px) {
+    .container{
+      flex-direction:column;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="box">Menu</div>
+  <div class="box">Content</div>
+  <div class="box">Sidebar</div>
+</div>
+
+</body>
+</html>
