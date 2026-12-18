@@ -1,0 +1,7 @@
+gunicorn
+
+python-decouple
+sqlparse
+tzdata
+whitenoise
+pymysql
